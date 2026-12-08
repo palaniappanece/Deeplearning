@@ -1,3 +1,10 @@
 torch
 scikit-learn
 tqdm
+numpy 
+pandas
+nltk
+matplotlib
+seaborn
+transformers
+spacy

@@ -6,20 +6,23 @@ readme = "README.md"
 authors = [
     { name = "palaniappanece", email = "palaniappan.thillainathan@gmail.com" }
 ]
-requires-python = ">=3.9"
+requires-python = ">=3.13"
 dependencies = [
-    "matplotlib>=3.9.4",
-    "numpy>=2.0.2",
-    "pandas>=2.3.3",
-    "scikit-learn>=1.6.1",
-    "tensorflow>=2.20.0",
-    "torch>=2.8.0",
+    "matplotlib>=3.11.2",
+    "nltk>=3.10.4",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.9.1",
+    "seaborn>=0.13.2",
+    "spacy>=3.8.18",
+    "torch>=2.15.0",
     "tqdm>=4.70.1",
+    "transformers>=5.27.0",
 ]
 
 [project.scripts]
 deeplearning = "deeplearning:main"
 
 [build-system]
-requires = ["uv_build>=0.13.12,<0.14.0"]
+requires = ["uv_build>=0.13.13,<0.14.0"]
 build-backend = "uv_build"
